@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Poetry
+.venv/
+virtualenv/
+env/
+.python-version
+
+# IDE
+.vscode/
+.idea/
+
+# Data and logs
+*.log
+*.dat
+*.wav
+output/

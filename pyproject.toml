@@ -1,0 +1,22 @@
+[project]
+name = "rdf-study"
+version = "0.1.0"
+description = "Collection of python scripts to study radio direction finding from different perspectives."
+authors = [
+    {name = "Danil Pichugin"}
+]
+requires-python = ">=3.11"
+dependencies = [
+    "stonesoup[cartopy,plotting] (>=1.8,<2.0)",
+    "numpy (>=2.4.3,<3.0.0)",
+    "scipy (>=1.17.1,<2.0.0)",
+    "matplotlib (>=3.10.8,<4.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+package-mode = false
